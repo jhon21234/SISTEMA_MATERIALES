@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SISTEMA_MATERIALES")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3baf74f4d14c48820027de287a743b218c5b139b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df8ed541e457bdec7ad148cb272653c4ca981418")]
 [assembly: System.Reflection.AssemblyProductAttribute("SISTEMA_MATERIALES")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SISTEMA_MATERIALES")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
